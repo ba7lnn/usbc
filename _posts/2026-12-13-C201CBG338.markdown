@@ -13,9 +13,15 @@ Features
 |----|-----|
 |RATED VOLTAGE: | 5V DC(RMS) |
 |RATED CURRENT: | 2A-3A |
+|VBUS(TER. NO.:A4,A9,B4,B9): | DC 3A (Total) |
+|GND(TER. NO.:A1,A12,B1,B12): | DC 3A (Total) |
+|VCONN(TER. NO.:B5): | DC 1.25A |
+|OTHERS ARE: | DC 0.25A  |
 |ENVIRONMENT: | -25℃ TO +80℃ |
-|INSULATING RESISTOR: |100MΩ(MIN) |
-|ON-STATE RESISTOR: | 40mΩ(MAX) |
+|NUMBER OF CONTACTS: | 16 POSITIONS |
+|DIELECTRIC WITHSTANDING VOLTAGE: |  100Vrms/1minute |
+|INSULATING RESISTANCE: |100MΩ(MIN initial) |
+|CONTACT RESISTANCE: | 40mΩ(MAX) |
 |----|-----|
 
 PCB:
@@ -30,8 +36,13 @@ P.C.Board: THICKNESS: 0.8±0.05mm (P/N:AC4L)
 
 SALT SPRAY:  5% SALT, 35℃ 48H
 
-PUSH-INSERT: 12.5mm/Min 5000time
-INSERT: 5-20n, PUSH: 8-20n
+|MATING DURABILITY|Value|
+|----|-----|
+| MATING DURABILITY: | 12.5mm/Min 8000time |
+| INSERT:<br/>PUSH: | 5-20n<br/> 8-20n |
+|----|----|
+ 
+ 
 
 1:	MATERIAL:
 
