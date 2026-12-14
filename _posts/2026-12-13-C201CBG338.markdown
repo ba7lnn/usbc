@@ -83,7 +83,7 @@ TERMINAL:
 | 60U" | MIN TIN PLATING ON SOLDERING AREA |
 |----|----|
 	
-OUTER SHELL::
+OUTER SHELL:
 
 |Plating|Value|
 |----|-----|
