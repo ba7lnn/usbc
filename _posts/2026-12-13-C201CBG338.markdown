@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "USB 2.0, 4Pad, Rp 56K C 10nf"
+title:  "USB 2.0, 4Pad, RESISTOR 56K(Rp) CAPACITOR 10nf"
 date:   2026-12-13 23:57:43 +0800
 categories: USB2.0
 P/N: C201CBG338
