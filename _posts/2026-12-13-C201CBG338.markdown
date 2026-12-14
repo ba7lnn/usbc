@@ -1,0 +1,66 @@
+---
+layout: post
+title:  "USB 2.0, 4Pad, Rp 56K C 10nf"
+date:   2026-12-13 23:57:43 +0800
+categories: USB2.0
+P/N: C201CBG338
+image: C201CBG338/C201CBG338.jgp
+---
+
+NOTES
+
+|--Data--|--Param---|
+|----|-----|
+|RATED VOLTAGE: | 5V DC(RMS) |
+|RATED CURRENT: | 2A-3A |
+|ENVIRONMENT: | -25℃ TO +80℃ |
+|INSULATING RESISTOR: |100MΩ(MIN) |
+|ON-STATE RESISTOR: | 40mΩ(MAX) |
+|----|-----|
+
+PCB:
+
+  P.C.Board: THICKNESS: 0.8±0.05mm (P/N:AC4L)
+
+    CAPACITOR: C1=10nF 10% (0402)
+    RESISTOR: R1=56K 5% (0402)
+
+SALT SPRAY:  5% SALT, 35℃ 48H
+
+PUSH-INSERT: 12.5mm/Min 5000time
+
+       INSERT: 5-20n, PUSH: 8-20n
+
+1:	MATERIAL:
+
+	HOUSING: LCP, UL94-V0 COLOR:WHITE
+	TERMINAL: H65 T=0.15 / 
+       WORK AREA PLATING 76u" GOLD （30Mico Inch)
+	OUTER SHELL: SUS304 T=0.15
+	MIDDLE LATCH: SUS201 T=0.35
+
+2:	FINISH:
+	
+	TERMINAL:
+	  30U" MIN NICKEL UNDER PLATING OVERALL
+	  60U" MIN TIN PLATING ON SOLDERING AREA
+ 	OUTER SHELL:
+	 0.5U" MIN GOLD UNDER PLATING OVERALL
+ 	MIDDLE LATCH:
+	 30U" MIN NICKEL UNDER PLATING OVERALL
+ 
+ 3: Compliant
+
+      RoHS2.0 & 94-V0
+
+***Document:***
+
+→ [Product Drawings](/assets/C201CBG338/C201CBG338.pdf)
+
+***Specifications:***
+
+→ [Application Specification]
+
+***Packaging Specifications***
+
+→ [SPK-Documents]
