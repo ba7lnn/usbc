@@ -6,8 +6,27 @@ categories: USB2.0
 P/N: C201CBG338
 image: C201CBG338/C201CBG338.jgp
 ---
+***Overview:***
 
-Features
+The TypeC Series connectors are compliant with the USB Type-C(R) specification which is a popular standard interface for various devices and appplications.
+
+This product can be used for dongles and USB Type-C harnesses(C to C/A/B  and others)
+
+(Note) USB Type-C(R) USB-C(R) are trademarks of USB implementers Forum.
+
+***Applicable Markets***
+
+Smartphones, tables, PCs, high-definition camcorder, digital still cameras(single-lens, reflex,compact), and others.
+
+***Features***
+
+■ Compatible with Universal Serial Bus Types-C Specification Release 2.2.<br/>
+■ Designed for high mechanical strength.<br/>
+■ Superior lock structure with high durability and clear click feeling during mating.<br/>
+■ Easy to insert with a smooth "R" on the tip of the mating area of the metal outer shell.<br/>
+
+
+Input/Output Connector, USB Type-C connector, 16 pos
 
 |Data|Param|
 |----|-----|
@@ -80,7 +99,7 @@ MIDDLE LATCH:
 	  
  3: Compliant
 
-|Plating|Value|
+|Compliant|-|
 |----|-----|
 | RoHS2.0 | YES |
 | 94-V0 | YES |
