@@ -65,7 +65,7 @@ SALT SPRAY:  5% SALT, 35℃ 48H
 
 1:	MATERIAL:
 
-|Material|Value|
+|Material|-|
 |----|-----|
 | HOUSING: | LCP, UL94-V0 COLOR:WHITE |
 | TERMINAL: | H65 T=0.15<br> WORK AREA PLATING 76u" GOLD （30Mico Inch) |
@@ -77,7 +77,7 @@ SALT SPRAY:  5% SALT, 35℃ 48H
 
 TERMINAL:
 
-|Plating|Value|
+|Plating|-|
 |----|-----|
 | 30U" | MIN NICKEL UNDER PLATING OVERALL |
 | 60U" | MIN TIN PLATING ON SOLDERING AREA |
@@ -85,14 +85,14 @@ TERMINAL:
 	
 OUTER SHELL:
 
-|Plating|Value|
+|Plating|-|
 |----|-----|
 | 0.5U" | MIN GOLD UNDER PLATING OVERALL |
 |----|----|
 
 MIDDLE LATCH:
 
-|Plating|Value|
+|Plating|-|
 |----|-----|
 | 30U" | MIN NICKEL UNDER PLATING OVERALL |
 |----|----|

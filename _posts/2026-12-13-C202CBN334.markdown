@@ -1,0 +1,119 @@
+---
+layout: post
+title:  "USB 2.0, 4Pad, PTC IHOLD 2A, RESISTOR 56K(Rp)"
+date:   2026-12-13 23:57:43 +0800
+categories: USB2.0
+P/N: C202CBN334
+image: C202CBN334/C202CBN334.jgp
+---
+***Overview:***
+
+The TypeC Series connectors are compliant with the USB Type-C(R) specification which is a popular standard interface for various devices and appplications.
+
+This product can be used for dongles and USB Type-C harnesses(C to C/A/B  and others)
+
+(Note) USB Type-C(R) USB-C(R) are trademarks of USB implementers Forum.
+
+***Applicable Markets***
+
+Smartphones, tables, PCs, high-definition camcorder, digital still cameras(single-lens, reflex,compact), and others.
+
+***Features***
+
+■ Compatible with Universal Serial Bus Types-C Specification Release 2.2.<br/>
+■ Designed for high mechanical strength.<br/>
+■ Superior lock structure with high durability and clear click feeling during mating.<br/>
+■ Easy to insert with a smooth "R" on the tip of the mating area of the metal outer shell.<br/>
+
+
+Input/Output Connector, USB Type-C connector, 16 pos
+
+|Data|Param|
+|----|-----|
+|RATED VOLTAGE: | 5V DC(RMS) |
+|RATED CURRENT: | 2A-3A |
+|VBUS(TER. NO.:A4,A9,B4,B9): | DC 3A (Total) |
+|GND(TER. NO.:A1,A12,B1,B12): | DC 3A (Total) |
+|VCONN(TER. NO.:B5): | DC 1.25A |
+|OTHERS ARE: | DC 0.25A  |
+|ENVIRONMENT: | -25℃ TO +80℃ |
+|NUMBER OF CONTACTS: | 16 POSITIONS |
+|DIELECTRIC WITHSTANDING VOLTAGE: |  100Vrms/1minute |
+|INSULATING RESISTANCE: |100MΩ(MIN initial) |
+|CONTACT RESISTANCE: | 40mΩ(MAX) |
+|----|-----|
+
+PCB:
+
+P.C.Board: THICKNESS: 0.8±0.05mm (P/N:AC4L)
+
+|Component|Value|
+|----|-----|
+| RESISTOR: | R1=56K 5% (0402) |
+| PTC IHOLD: | DC 2A (1206) |
+|----|----|
+
+SALT SPRAY:  5% SALT, 35℃ 48H
+
+|MATING DURABILITY|Value|
+|----|-----|
+| MATING DURABILITY: | 12.5mm/Min 8000time |
+| INSERT:<br/>PUSH: | 5-20n<br/> 8-20n |
+|----|----|
+ 
+ 
+
+1:	MATERIAL:
+
+|Material|-|
+|----|-----|
+| HOUSING: | LCP, UL94-V0 COLOR:WHITE |
+| TERMINAL: | C2680 T=0.15<br> WORK AREA PLATING G/F GOLD （0.5u") |
+| OUTER SHELL: | SUS304 T=0.15 |
+| MIDDLE LATCH: | SUS201 T=0.35 |
+|----|----|
+
+2:	FINISH:
+
+TERMINAL:
+
+|Plating|-|
+|----|-----|
+| 30U" | MIN NICKEL UNDER PLATING OVERALL |
+| 60U" | MIN TIN PLATING ON SOLDERING AREA |
+|----|----|
+	
+OUTER SHELL:
+
+|Plating|-|
+|----|-----|
+| 0.5U" | MIN GOLD UNDER PLATING OVERALL |
+|----|----|
+
+MIDDLE LATCH:
+
+|Plating|-|
+|----|-----|
+| 30U" | MIN NICKEL UNDER PLATING OVERALL |
+|----|----|
+	  
+ 3: Compliant
+
+|Compliant|-|
+|----|-----|
+| RoHS2.0 | YES |
+| 94-V0 | YES |
+|----|----|
+
+
+***Technical Document:***
+
+→ [Product Drawings](/assets/C202CBN334/C202CBN334.pdf)
+
+***Specifications:***
+
+→ [Application Specification]
+
+***Packaging Specifications***
+
+→ [SPK-Documents]
