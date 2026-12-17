@@ -1,10 +1,13 @@
 ---
 layout: post
-title:  "USB 2.0, 4Pad, PTC IHOLD 2A, RESISTOR 56K(Rp)"
+title:  "USB 2.0, 4Pads, PTC IHOLD 2A, RESISTOR 56K(Rp)"
+subtitle: USB 2.0 4pads.
 date:   2026-12-13 23:57:43 +0800
 categories: USB2.0
 P/N: C202CBN334
-image: C202CBN334/C202CBN334.jgp
+image: /assets/C202CBN334/C202CBN334.jpg
+image-small: /assets/C202CBN334/C202CBN334-small.jpg
+tags: USB2.0 4PADS
 ---
 ***Overview:***
 
