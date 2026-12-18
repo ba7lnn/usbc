@@ -1,0 +1,122 @@
+---
+layout: post
+title:  "USB 3.1, 16Pad, ALT MODE 4.8G"
+date:   2026-11-29 23:57:43 +0800
+categories: USB3.1
+P/N: C301GBG338
+image: /assets/C301GBN338/C301GBN338.jpg
+image-small: /assets/C301GBN338/C301GBN338-small.jpg
+---
+***Overview:***
+
+The TypeC Series connectors are compliant with the USB Type-C(R) specification which is a popular standard interface for various devices and appplications.
+
+This product can be used for dongles and USB Type-C harnesses(ONLY C to C)
+
+(Note) USB Type-C(R) USB-C(R) are trademarks of USB implementers Forum.
+
+***Applicable Markets***
+
+Smartphones, tables, PCs, high-definition camcorder, digital still cameras(single-lens, reflex,compact), and others.
+
+***Features***
+
+■ USB PD 100W (Emark IC: HUSB332D/8826D) <br/>
+■ ALT Mode with video<br/>
+■ Compatible with Universal Serial Bus Types-C Specification Release 3.1.<br/>
+■ Designed for high mechanical strength.<br/>
+■ Superior lock structure with high durability and clear click feeling during mating.<br/>
+■ Easy to insert with a smooth "R" on the tip of the mating area of the metal outer shell.<br/>
+
+Input/Output Connector, USB Type-C connector, 24 pos
+
+|Data|Param|
+|----|-----|
+|RATED VOLTAGE: | 20V DC(RMS) |
+|RATED CURRENT: | 5A |
+|VBUS(TER. NO.:A4,A9,B4,B9): | DC 5A (Total) |
+|GND(TER. NO.:A1,A12,B1,B12): | DC 5A (Total) |
+|VCONN(TER. NO.:B5): | DC 1.25A |
+|OTHERS ARE: | DC 0.25A  |
+|ENVIRONMENT: | -25℃ TO +80℃ |
+|NUMBER OF CONTACTS: | 24 POSITIONS |
+|DIELECTRIC WITHSTANDING VOLTAGE: |  100Vrms/1minute |
+|INSULATING RESISTANCE: |100MΩ(MIN initial) |
+|CONTACT RESISTANCE: | 40mΩ(MAX) |
+|----|-----|
+
+PCB:
+
+P.C.Board: THICKNESS: 0.8±0.05mm (P/N:AC4L)
+
+|Component|Value|
+|----|-----|
+| CAPACITOR: | C1=10nF 10% (0402) |
+| EMARK IC: | HUSB332D / 8826D |
+|----|----|
+
+SALT SPRAY:  5% SALT, 35℃ 48H
+
+|MATING DURABILITY|Value|
+|----|-----|
+| MATING DURABILITY: | 12.5mm/Min 8000time |
+| INSERT:<br/>PUSH: | 5-20n<br/> 8-20n |
+|----|----|
+ 
+ 
+
+1:	MATERIAL:
+
+|Material|-|
+|----|-----|
+| HOUSING: | LCP, UL94-V0 COLOR:WHITE |
+| TERMINAL: | C7025 T=0.15<br> WORK AREA PLATING 3u" GOLD |
+| OUTER SHELL: | SUS304 T=0.15 |
+| MIDDLE LATCH: | SUS201 T=0.35 |
+| FRONT SPRING: | SUS301 T=0.1 |
+|----|----|
+
+2:	FINISH:
+
+TERMINAL:
+
+|Plating|-|
+|----|-----|
+| 30U" | MIN NICKEL UNDER PLATING OVERALL |
+| 60U" | MIN TIN PLATING ON SOLDERING AREA |
+|----|----|
+	
+OUTER SHELL:
+
+|Plating|-|
+|----|-----|
+| 0.5U" | MIN GOLD UNDER PLATING OVERALL |
+|----|----|
+
+MIDDLE LATCH:
+
+|Plating|-|
+|----|-----|
+| 30U" | MIN NICKEL UNDER PLATING OVERALL |
+|----|----|
+	  
+ 3: Compliant
+
+|Compliant|-|
+|----|-----|
+| RoHS2.0 | YES |
+| 94-V0 | YES |
+|----|----|
+
+
+***Technical Document:***
+
+→ [Product Drawings](/assets/C301GBN338/C301GBN338.pdf)
+
+***Specifications:***
+
+→ [Application Specification]
+
+***Packaging Specifications***
+
+→ [SPK-Documents]
