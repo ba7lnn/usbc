@@ -64,7 +64,7 @@ SALT SPRAY:  5% SALT, 35℃ 48H
  
  
 
-1:	MATERIAL:
+1: MATERIAL:
 
 |Material|-|
 |----|-----|
@@ -74,7 +74,7 @@ SALT SPRAY:  5% SALT, 35℃ 48H
 | MIDDLE LATCH: | SUS201 T=0.35 |
 |----|----|
 
-2:	FINISH:
+2: FINISH:
 
 TERMINAL:
 
@@ -91,13 +91,6 @@ OUTER SHELL:
 | 0.5U" | MIN GOLD UNDER PLATING OVERALL |
 |----|----|
 
-MIDDLE LATCH:
-
-|Plating|-|
-|----|-----|
-| 30U" | MIN NICKEL UNDER PLATING OVERALL |
-|----|----|
-	  
  3: Compliant
 
 |Compliant|-|
@@ -117,4 +110,4 @@ MIDDLE LATCH:
 
 ***Packaging Specifications***
 
-→ [SPK-Documents]
+→ [SPK-Documents](/assets/spk-normal/spk-normal.pdf)

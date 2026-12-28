@@ -93,12 +93,6 @@ OUTER SHELL:
 | 0.5U" | MIN GOLD UNDER PLATING OVERALL |
 |----|----|
 
-MIDDLE LATCH:
-
-|Plating|-|
-|----|-----|
-| 30U" | MIN NICKEL UNDER PLATING OVERALL |
-|----|----|
 	  
  3: Compliant
 
@@ -119,4 +113,4 @@ MIDDLE LATCH:
 
 ***Packaging Specifications***
 
-→ [SPK-Documents]
+→ [SPK-Documents](/assets/spk-normal/spk-normal.pdf)
