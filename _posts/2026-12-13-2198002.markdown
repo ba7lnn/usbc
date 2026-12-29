@@ -5,8 +5,8 @@ subtitle: USB 2.0 4pads.
 date:   2026-12-13 23:57:43 +0800
 categories: USB2.0
 P/N: 2198002
-image: /assets/3308001/3308001.jpg
-image-small: /assets/3308001/2198002-small.jpg
+image: /assets/2198002/2198002.jpg
+image-small: /assets/2198002/2198002-small.jpg
 tags: USB2.0 4PADS
 ---
 ***Overview:***
