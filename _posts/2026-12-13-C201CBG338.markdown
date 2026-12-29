@@ -106,8 +106,8 @@ OUTER SHELL:
 
 ***Specifications:***
 
-→ [Application Specification]
+→ [Application Specification](/assets/documents/app-specification-rev1.pdf)
 
 ***Packaging Specifications***
 
-→ [SPK-Documents](/assets/spk-normal/spk-normal.pdf)
+→ [SPK-Documents](/assets/documents/spk-normal-rev1.pdf)
