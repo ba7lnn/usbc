@@ -1,19 +1,17 @@
 ---
 layout: post
-title:  "USB 2.0, 4Pads, PTC IHOLD 2A, RESISTOR 56K(Rp)"
-subtitle: USB 2.0 4pads.
-date:   2026-12-13 23:57:43 +0800
-categories: USB2.0
-P/N: C202CBN334
-image: /assets/C202CBN334/C202CBN334.jpg
-image-small: /assets/C202CBN334/C202CBN334-small.jpg
-tags: USB2.0 4PADS
+title:  "USB 3.1, 16Pad, ALT MODE 4.8G"
+date:   2026-11-29 23:57:43 +0800
+categories: USB3.1
+P/N: C301GBG338
+image: /assets/3308001/3308001.jpg
+image-small: /assets/3308001/3308001-small.jpg
 ---
 ***Overview:***
 
 The TypeC Series connectors are compliant with the USB Type-C(R) specification which is a popular standard interface for various devices and appplications.
 
-This product can be used for dongles and USB Type-C harnesses(C to C/A/B  and others)
+This product can be used for dongles and USB Type-C harnesses(ONLY C to C)
 
 (Note) USB Type-C(R) USB-C(R) are trademarks of USB implementers Forum.
 
@@ -23,24 +21,25 @@ Smartphones, tables, PCs, high-definition camcorder, digital still cameras(singl
 
 ***Features***
 
-■ Compatible with Universal Serial Bus Types-C Specification Release 2.2.<br/>
+■ USB PD 100W (Emark IC: HUSB332D/8826D) <br/>
+■ ALT Mode with video<br/>
+■ Compatible with Universal Serial Bus Types-C Specification Release 3.1.<br/>
 ■ Designed for high mechanical strength.<br/>
 ■ Superior lock structure with high durability and clear click feeling during mating.<br/>
 ■ Easy to insert with a smooth "R" on the tip of the mating area of the metal outer shell.<br/>
 
-
-Input/Output Connector, USB Type-C connector, 16 pos
+Input/Output Connector, USB Type-C connector, 24 pos
 
 |Data|Param|
 |----|-----|
-|RATED VOLTAGE: | 5V DC(RMS) |
-|RATED CURRENT: | 2A-3A |
-|VBUS(TER. NO.:A4,A9,B4,B9): | DC 3A (Total) |
-|GND(TER. NO.:A1,A12,B1,B12): | DC 3A (Total) |
+|RATED VOLTAGE: | 20V DC(RMS) |
+|RATED CURRENT: | 5A |
+|VBUS(TER. NO.:A4,A9,B4,B9): | DC 5A (Total) |
+|GND(TER. NO.:A1,A12,B1,B12): | DC 5A (Total) |
 |VCONN(TER. NO.:B5): | DC 1.25A |
 |OTHERS ARE: | DC 0.25A  |
 |ENVIRONMENT: | -25℃ TO +80℃ |
-|NUMBER OF CONTACTS: | 16 POSITIONS |
+|NUMBER OF CONTACTS: | 24 POSITIONS |
 |DIELECTRIC WITHSTANDING VOLTAGE: |  100Vrms/1minute |
 |INSULATING RESISTANCE: |100MΩ(MIN initial) |
 |CONTACT RESISTANCE: | 40mΩ(MAX) |
@@ -52,8 +51,8 @@ P.C.Board: THICKNESS: 0.8±0.05mm (P/N:AC4L)
 
 |Component|Value|
 |----|-----|
-| RESISTOR: | R1=56K 5% (0402) |
-| PTC IHOLD: | DC 2A (1206) |
+| CAPACITOR: | C1=10nF 10% (0402) |
+| EMARK IC: | HUSB332D / 8826D |
 |----|----|
 
 SALT SPRAY:  5% SALT, 35℃ 48H
@@ -66,17 +65,18 @@ SALT SPRAY:  5% SALT, 35℃ 48H
  
  
 
-1: MATERIAL:
+1:	MATERIAL:
 
 |Material|-|
 |----|-----|
 | HOUSING: | LCP, UL94-V0 COLOR:WHITE |
-| TERMINAL: | C2680 T=0.15<br> WORK AREA PLATING G/F GOLD （0.5u") |
+| TERMINAL: | C7025 T=0.18<br> WORK AREA PLATING 3u" GOLD |
 | OUTER SHELL: | SUS304 T=0.15 |
 | MIDDLE LATCH: | SUS201 T=0.35 |
+| FRONT SPRING: | SUS301 T=0.1 |
 |----|----|
 
-2: FINISH:
+2:	FINISH:
 
 TERMINAL:
 
@@ -94,7 +94,7 @@ OUTER SHELL:
 |----|----|
 
 	  
-3: Compliant
+ 3: Compliant
 
 |Compliant|-|
 |----|-----|
@@ -105,8 +105,7 @@ OUTER SHELL:
 
 ***Technical Document:***
 
-→ [Product Drawings](/assets/C202CBN334/C202CBN334.pdf)<br/>
-→ [PTC Specification](/assets/documents/ptc-dt-1206-200.pdf)
+→ [Product Drawings](/assets/3308001/3308001.pdf)
 
 ***Specifications:***
 

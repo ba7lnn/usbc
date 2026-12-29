@@ -3,9 +3,9 @@ layout: post
 title:  "USB 2.0, 4Pad, RESISTOR 56K(Rp) CAPACITOR 10nf"
 date:   2026-12-13 23:57:43 +0800
 categories: USB2.0
-P/N: C201CBG338
-image: /assets/C201CBG338/C201CBG338.jpg
-image-small: /assets/C201CBG338/C201CBG338-small.jpg
+P/N: 2198001
+image: /assets/2198001/2198001.jpg
+image-small: /assets/2198001/2198001-small.jpg
 ---
 ***Overview:***
 
@@ -102,7 +102,7 @@ OUTER SHELL:
 
 ***Technical Document:***
 
-→ [Product Drawings](/assets/C201CBG338/C201CBG338.pdf)
+→ [Product Drawings](/assets/2198001/2198001.pdf)
 
 ***Specifications:***
 
