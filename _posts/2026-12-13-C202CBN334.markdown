@@ -106,6 +106,7 @@ OUTER SHELL:
 ***Technical Document:***
 
 → [Product Drawings](/assets/C202CBN334/C202CBN334.pdf)
+
 → [PTC Specification](/assets/C202CBN334/ptc-dt-1206-200.pdf)
 
 ***Specifications:***
