@@ -3,9 +3,11 @@ layout: post
 title:  "USB 3.1, 16Pad, ALT MODE 4.8G"
 date:   2026-11-29 23:57:43 +0800
 permalink: /products/3308001.html
-P/N: C301GBG338
+partnumber: 3308001
 image: /assets/3308001/3308001.jpg
 image-small: /assets/3308001/3308001-small.jpg
+status: Active
+keywords: TypeC, PD 100W, USB3.0
 ---
 ***Overview:***
 

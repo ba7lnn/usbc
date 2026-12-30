@@ -16,9 +16,25 @@ layout: default
       {%- endif -%}</p>
   </header>
 
+  {%- if page.partnumber -%}
+  <h5 class="partnumber">Part Number: {{ page.partnumber }}</h5>
+  {%- endif -%}
+
+  {%- if page.status -%}
+  <h5 class="status">Status: <b> {{ page.status }} </b></h5>
+  {%- endif -%}
+
+  {%- if page.keywords -%}
+  <div class="keyowrds">
+  keywords: {{ page.keywords }}
+  </div>
+  {%- endif -%}
+
   <div class="post-content e-content" itemprop="articleBody">
   <img src="{{page.image}}" alt="{{page.image}} "/>
   </div>
+
+
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
