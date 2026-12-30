@@ -3,7 +3,7 @@ layout: post
 title:  "USB 2.0, 4Pads, PTC IHOLD 2A, RESISTOR 56K(Rp)"
 subtitle: USB 2.0 4pads.
 date:   2026-12-13 23:57:43 +0800
-categories: USB2.0
+permalink: /products/2198002.html
 P/N: 2198002
 image: /assets/2198002/2198002.jpg
 image-small: /assets/2198002/2198002-small.jpg

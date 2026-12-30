@@ -2,7 +2,7 @@
 layout: post
 title:  "USB 2.0, 4Pad, RESISTOR 56K(Rp) CAPACITOR 10nf"
 date:   2026-12-13 23:57:43 +0800
-categories: USB2.0
+permalink: /products/2198001.html
 P/N: 2198001
 image: /assets/2198001/2198001.jpg
 image-small: /assets/2198001/2198001-small.jpg
